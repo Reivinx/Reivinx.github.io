@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reivinx · Traducciones de fans</title>
+<meta name="description" content="Traducciones de fans al español de juegos de portátiles descontinuadas. Avances, capturas y parches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Rubik:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#17110f; --ink:#2b1a1f; --paper:#f1e6dc; --paper2:#e6d6c8; --frame:#5a2a36; --frame2:#8b3f4f;
+  --accent:#d9304f; --gold:#e8b04a; --text:#efe6de; --muted:#a8968c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Rubik',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;opacity:.25;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.35) 0 1px,transparent 1px 3px)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.dot{font-family:'DotGothic16',monospace}
+
+/* ---------- Cuadro de diálogo (el estilo base de la página) ---------- */
+.box{position:relative;background:var(--paper);color:var(--ink);border:3px solid var(--frame);border-radius:3px;
+  box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--frame2),5px 5px 0 #000}
+.box::before,.box::after{content:"";position:absolute;width:9px;height:9px;background:var(--gold);border:2px solid var(--frame);transform:rotate(45deg)}
+.box::before{top:-7px;left:-7px}
+.box::after{bottom:-7px;right:-7px}
+.nameplate{position:absolute;top:-16px;left:18px;background:var(--frame);color:#fff;font-family:'DotGothic16';font-size:.95rem;padding:2px 14px;border:2px solid var(--gold);z-index:2}
+
+/* ---------- Cabecera ---------- */
+.top{border-bottom:2px solid #2c201d}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{font-weight:900;font-size:1.5rem;letter-spacing:-1px;text-decoration:none}
+.brand b{color:var(--accent)}
+.brand small{font-family:'DotGothic16';font-weight:400;font-size:.8rem;color:var(--muted);letter-spacing:0;margin-left:8px}
+.menu{display:flex;gap:4px;list-style:none}
+.menu a{display:block;font-family:'DotGothic16';text-decoration:none;padding:6px 10px 6px 20px;position:relative;color:var(--muted)}
+.menu a::before{content:"▶";position:absolute;left:4px;font-size:.7rem;top:9px;color:var(--gold);opacity:0}
+.menu a:hover{color:var(--text)}
+.menu a:hover::before{opacity:1;animation:nudge .5s steps(2) infinite}
+@keyframes nudge{50%{transform:translateX(2px)}}
+
+/* ---------- Portada ---------- */
+.hero{position:relative;height:430px;background:#2b1a1f center 30%/cover;border-bottom:3px solid var(--frame)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,17,15,.1) 40%,rgba(23,17,15,.85) 100%)}
+.hero .wrap{position:relative;z-index:2;height:100%;display:flex;align-items:flex-end;padding-bottom:30px}
+.hero .box{max-width:680px;padding:22px 26px 18px;font-size:1.08rem}
+.hero h1{font-weight:900;font-size:1.65rem;line-height:1.15;margin-bottom:6px;letter-spacing:-.5px}
+.hero .cursor{display:inline-block;margin-left:4px;color:var(--accent);animation:bob .8s steps(2) infinite}
+@keyframes bob{50%{transform:translateY(3px)}}
+
+/* ---------- Pestañas de consola (se generan solas) ---------- */
+.tabs{display:flex;gap:0;flex-wrap:wrap;margin:34px 0 0;border-bottom:3px solid var(--frame)}
+.tab{font-family:'DotGothic16';font-size:1rem;background:#241a18;color:var(--muted);border:2px solid #3a2a27;border-bottom:none;padding:7px 18px;cursor:pointer;margin-right:4px;position:relative;top:3px}
+.tab:hover{color:var(--text)}
+.tab.on{background:var(--frame);color:#fff;border-color:var(--frame)}
+.tab i{font-style:normal;color:var(--gold);margin-left:6px}
+
+/* ---------- Estructura ---------- */
+.layout{display:grid;grid-template-columns:1fr 290px;gap:34px;padding:34px 0 60px}
+h2{font-weight:900;font-size:1.9rem;letter-spacing:-1px;margin:0 0 22px;line-height:1}
+h2 span{font-family:'DotGothic16';font-weight:400;font-size:.95rem;color:var(--gold);letter-spacing:0;margin-left:10px}
+section{margin-bottom:56px}
+
+/* ---------- Proyectos ---------- */
+.project{display:grid;grid-template-columns:280px 1fr;margin-bottom:28px}
+.project .shot{border-right:3px solid var(--frame);background:center/cover;min-height:210px;position:relative}
+.console{position:absolute;bottom:10px;left:10px;font-family:'DotGothic16';background:var(--c,#333);color:#fff;padding:1px 10px;border:2px solid #000;font-size:.9rem}
+.project .info{padding:20px 22px}
+.project h3{font-weight:900;font-size:1.35rem;line-height:1.15;letter-spacing:-.5px}
+.project .sub{font-size:.9rem;color:#6e5560;margin:4px 0 14px}
+.hp{display:flex;align-items:center;gap:10px;font-family:'DotGothic16'}
+.hp .lbl{color:var(--frame2);font-size:.95rem}
+.hp .cells{display:flex;gap:3px;flex:1}
+.hp .cells span{flex:1;height:14px;background:#d4c2b3;border:1px solid #b9a493}
+.hp .cells span.f{background:var(--accent);border-color:#8e1c33}
+.hp .val{font-size:1.1rem;min-width:44px;text-align:right}
+.tasks{list-style:none;margin:14px 0 0;font-size:.92rem;columns:2;column-gap:20px}
+.tasks li{padding:2px 0;break-inside:avoid}
+.tasks li::before{content:"□ ";color:#9b8577}
+.tasks li.w::before{content:"■ ";color:var(--gold)}
+.tasks li.d::before{content:"■ ";color:#3d8b5a}
+.tasks li em{font-style:normal;color:#8a7266;font-size:.85rem}
+.links{margin-top:16px;display:flex;gap:18px;flex-wrap:wrap;font-family:'DotGothic16'}
+.links a{text-decoration:none;color:var(--frame);border-bottom:2px solid var(--frame2)}
+.links a:hover{color:var(--accent)}
+.links .soon{color:#9b8577}
+
+/* ---------- Avances ---------- */
+.post{padding:30px 24px 22px;margin-bottom:40px}
+.post .when{font-family:'DotGothic16';color:#8a7266;font-size:.9rem}
+.post h3{font-weight:900;font-size:1.4rem;line-height:1.2;letter-spacing:-.5px;margin:2px 0 12px}
+.post-body p+p{margin-top:10px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.shots img{border:2px solid var(--frame);cursor:zoom-in;aspect-ratio:960/544;object-fit:cover}
+.shots img:hover{outline:2px solid var(--accent)}
+.vs{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vs figure{position:relative}
+.vs figcaption{font-family:'DotGothic16';font-size:.9rem;margin-bottom:4px;color:#6e5560}
+.vs img{border:2px solid var(--frame);cursor:zoom-in}
+
+/* ---------- Barra lateral ---------- */
+aside .box{padding:26px 18px 16px;margin-bottom:34px;font-size:.93rem}
+aside p+p{margin-top:8px}
+.clist{list-style:none}
+.clist li{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #c4ae9e;font-family:'DotGothic16'}
+.clist li:last-child{border:none}
+.clist li b{font-weight:400;color:var(--c)}
+.side-link{display:block;font-family:'DotGothic16';text-decoration:none;padding:4px 0}
+.side-link:hover{color:var(--accent)}
+.legal{font-size:.85rem!important;color:#5d4750}
+
+/* ---------- Formularios ---------- */
+.form-box{padding:30px 24px 22px}
+.hint{color:#6e5560;font-size:.93rem;margin-bottom:14px}
+form{display:grid;gap:12px}
+label{font-family:'DotGothic16';font-size:.95rem}
+input,textarea{width:100%;padding:10px;border:2px solid var(--frame);background:#fffaf5;color:var(--ink);font-family:inherit;font-size:1rem;border-radius:2px}
+input:focus,textarea:focus{outline:2px solid var(--gold)}
+textarea{min-height:110px;resize:vertical}
+button{justify-self:start;font-family:'DotGothic16';font-size:1.05rem;background:var(--frame);color:#fff;border:2px solid #000;padding:7px 22px;cursor:pointer;box-shadow:3px 3px 0 #000}
+button:hover{background:var(--accent)}
+button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+#form-status{font-family:'DotGothic16'}
+#HCB_comment_box textarea,#HCB_comment_box input[type=text]{background:#fffaf5!important;border:2px solid var(--frame)!important}
+
+#lightbox{position:fixed;inset:0;background:rgba(10,6,5,.94);display:none;place-items:center;z-index:100;padding:20px;cursor:zoom-out}
+#lightbox.open{display:grid}
+#lightbox img{max-height:88vh;border:3px solid var(--paper)}
+
+footer{border-top:2px solid #2c201d;padding:22px 0;color:var(--muted);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  .project{grid-template-columns:1fr}
+  .project .shot{border-right:none;border-bottom:3px solid var(--frame)}
+}
+@media (max-width:600px){
+  .menu{display:none}
+  .hero{height:380px}
+  .hero h1{font-size:1.3rem}
+  .shots,.vs{grid-template-columns:1fr}
+  .tasks{columns:1}
+}
+.loading{color:var(--muted);font-family:'DotGothic16'}
+.sobre p{white-space:pre-line}
+</style>
+</head>
+<body>
+
+<!--
+  ESTE ARCHIVO ES SOLO EL DISEÑO. No necesitas tocarlo.
+  El contenido se edita desde Pages CMS (archivos en la carpeta /data).
+-->
+
+<div class="top">
+  <div class="wrap">
+    <a href="#" class="brand">Reivin<b>x</b><small>traducciones de fans</small></a>
+    <ul class="menu">
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#avances">Avances</a></li>
+      <li><a href="#comentarios">Comentarios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</div>
+
+<header class="hero" id="hero">
+  <div class="wrap">
+    <div class="box">
+      <span class="nameplate">Reivinx</span>
+      <h1 id="hero-title"></h1>
+      <span id="hero-text"></span><span class="cursor">▼</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="tabs" id="tabs"></div>
+  <div class="layout">
+  <main>
+    <section id="proyectos">
+      <h2>Proyectos <span id="count"></span></h2>
+      <div id="project-list"><p class="loading">Cargando…</p></div>
+    </section>
+
+    <section id="avances">
+      <h2>Avances</h2>
+      <div id="post-list"><p class="loading">Cargando…</p></div>
+    </section>
+
+    <section id="comentarios">
+      <h2>Comentarios</h2>
+      <div class="box form-box">
+        <span class="nameplate">Libro de visitas</span>
+        <p class="hint">No necesitas cuenta, basta con un apodo. Reviso los comentarios antes de publicarlos. No pidas ROMs ni ISOs, por favor.</p>
+        <!-- ▼▼▼ PEGA AQUÍ TU CÓDIGO DE HTML COMMENT BOX (reemplaza la línea de abajo). Es lo único que se edita en este archivo. ▼▼▼ -->
+        <div id="HCB_comment_box"><em>Los comentarios aparecerán aquí.</em></div>
+        <!-- ▲▲▲ FIN ▲▲▲ -->
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="box form-box">
+        <span class="nameplate">Mensaje privado</span>
+        <p class="hint">¿Viste un error, quieres ayudar a probar un parche o simplemente saludar? Esto me llega directo al correo.</p>
+        <form id="contact-form" action="https://formspree.io/f/xnpdyvyn" method="POST">
+          <div><label for="nombre">Nombre o apodo</label><input id="nombre" type="text" name="nombre" required></div>
+          <div><label for="email">Correo (opcional, si quieres respuesta)</label><input id="email" type="email" name="email"></div>
+          <div><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" required></textarea></div>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <button type="submit">Enviar ▶</button>
+          <p id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <aside>
+    <div class="box sobre">
+      <span class="nameplate">Sobre mí</span>
+      <p id="about"></p>
+    </div>
+    <div class="box">
+      <span class="nameplate">Consolas</span>
+      <ul class="clist" id="clist"></ul>
+    </div>
+    <div class="box" id="social" hidden>
+      <span class="nameplate">Sígueme</span>
+      <a class="side-link" id="fb" href="#" target="_blank" rel="noopener">▶ Facebook</a>
+    </div>
+    <div class="box">
+      <span class="nameplate">Aviso</span>
+      <p class="legal">Proyecto de fans sin fines de lucro y sin relación con los dueños de los juegos. Aquí no se comparten juegos, ROMs ni ISOs: los parches solo funcionan sobre tu propia copia. Las marcas son de sus dueños. Si tienes los derechos de algo publicado aquí y quieres que lo retire, escríbeme y lo hago.</p>
+    </div>
+  </aside>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Reivinx Game Translations</span>
+    <span class="dot">Hecho a pulso, línea por línea.</span>
+  </div>
+</footer>
+
+<div id="lightbox"><img alt=""></div>
+
+<script>
+const CONSOLES = {
+  psp:  { name: 'PSP',          color: '#2f5fb8' },
+  vita: { name: 'PS Vita',      color: '#1a8fc2' },
+  nds:  { name: 'Nintendo DS',  color: '#6b6f78' },
+  '3ds':{ name: 'Nintendo 3DS', color: '#c22f2f' },
+  gba:  { name: 'GBA',          color: '#6a3fb0' }
+};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img = p => esc(p || '');
+const MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const fecha = f => { const m = String(f || '').match(/(\d{4})-(\d{2})-(\d{2})/); return m ? `${+m[3]} de ${MESES[+m[2]-1]} de ${m[1]}` : esc(f); };
+const load = url => fetch(url + '?v=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
+document.getElementById('year').textContent = new Date().getFullYear();
+
+Promise.all([load('data/sitio.json'), load('data/proyectos.json'), load('data/avances.json')]).then(([sitio, proyectos, avances]) => {
+  sitio = sitio || {}; proyectos = proyectos || []; avances = avances || [];
+
+  // Textos generales
+  document.getElementById('hero-title').textContent = sitio.bienvenida_titulo || '';
+  document.getElementById('hero-text').textContent = sitio.bienvenida_texto || '';
+  if (sitio.portada) document.getElementById('hero').style.backgroundImage = `url('${sitio.portada}')`;
+  document.getElementById('about').textContent = sitio.sobre_mi || '';
+  if (sitio.facebook) { document.getElementById('fb').href = sitio.facebook; document.getElementById('social').hidden = false; }
+
+  // Proyectos
+  document.getElementById('project-list').innerHTML = proyectos.map(p => {
+    const c = CONSOLES[p.consola] || { name: p.consola || '', color: '#444' };
+    const pr = Math.max(0, Math.min(100, +p.progreso || 0)), full = Math.round(pr / 10);
+    const cells = Array.from({ length: 10 }, (_, i) => `<span class="${i < full ? 'f' : ''}"></span>`).join('');
+    const tareas = (p.tareas || []).map(t => {
+      const cls = t.estado === 'listo' ? 'd' : t.estado === 'curso' ? 'w' : '';
+      const nota = t.estado === 'curso' ? ' <em>— en eso estoy</em>' : t.estado === 'listo' ? ' <em>— listo</em>' : '';
+      return `<li class="${cls}">${esc(t.nombre)}${nota}</li>`;
+    }).join('');
+    const parche = p.parche ? `<a href="${esc(p.parche)}" target="_blank" rel="noopener">Descargar parche</a>` : `<span class="soon">Parche: aún no</span>`;
+    return `<article class="box project" data-console="${esc(p.consola)}">
+      <div class="shot" style="background-image:url('${img(p.portada)}')"><span class="console" style="--c:${c.color}">${esc(c.name)}</span></div>
+      <div class="info">
+        <h3>${esc(p.titulo)}</h3>
+        <div class="sub">${esc(p.detalles)}</div>
+        <div class="hp"><span class="lbl">AVANCE</span><div class="cells">${cells}</div><span class="val">${pr}%</span></div>
+        <ul class="tasks">${tareas}</ul>
+        <div class="links"><a href="#avances">Ver avances</a>${parche}</div>
+      </div>
+    </article>`;
+  }).join('') || '<p class="loading">Pronto habrá proyectos aquí.</p>';
+  document.getElementById('count').textContent = proyectos.length ? proyectos.length + (proyectos.length === 1 ? ' en curso' : ' en total') : '';
+
+  // Avances (los más nuevos primero)
+  avances.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
+  document.getElementById('post-list').innerHTML = avances.map(a => {
+    const caps = (a.capturas || []).filter(Boolean);
+    const gal = caps.length ? `<div class="shots">${caps.map(s => `<img src="${img(s)}" alt="Captura" loading="lazy">`).join('')}</div>` : '';
+    const vs = a.original && a.traducida ? `<div class="vs">
+        <figure><figcaption>Así está el original…</figcaption><img src="${img(a.original)}" alt="Original" loading="lazy"></figure>
+        <figure><figcaption>…y así va quedando</figcaption><img src="${img(a.traducida)}" alt="Traducido" loading="lazy"></figure></div>` : '';
+    return `<article class="box post" data-console="${esc(a.consola)}">
+      ${a.juego ? `<span class="nameplate">${esc(a.juego)}</span>` : ''}
+      <div class="when">${fecha(a.fecha)}</div>
+      <h3>${esc(a.titulo)}</h3>
+      <div class="post-body">${a.texto || ''}</div>
+      ${gal}${vs}
+    </article>`;
+  }).join('') || '<p class="loading">Todavía no hay avances publicados.</p>';
+
+  // Consolas: solo las que tienen proyectos
+  const projEls = [...document.querySelectorAll('.project')], postEls = [...document.querySelectorAll('.post')];
+  const used = Object.keys(CONSOLES).filter(k => proyectos.some(p => p.consola === k));
+  const n = k => proyectos.filter(p => p.consola === k).length;
+  document.getElementById('clist').innerHTML = used.map(k => `<li style="--c:${CONSOLES[k].color}">${CONSOLES[k].name}<b>${n(k)} proyecto${n(k) > 1 ? 's' : ''}</b></li>`).join('');
+  const tabs = document.getElementById('tabs');
+  if (used.length < 2) tabs.style.display = 'none';
+  tabs.innerHTML = `<button class="tab on" data-f="all">Todo<i>${proyectos.length}</i></button>` + used.map(k => `<button class="tab" data-f="${k}">${CONSOLES[k].name}<i>${n(k)}</i></button>`).join('');
+  tabs.addEventListener('click', e => {
+    const t = e.target.closest('.tab'); if (!t) return;
+    tabs.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === t));
+    [...projEls, ...postEls].forEach(el => el.style.display = (t.dataset.f === 'all' || el.dataset.console === t.dataset.f) ? '' : 'none');
+  });
+
+  // Visor de imágenes
+  const lb = document.getElementById('lightbox');
+  document.querySelectorAll('.shots img, .vs img').forEach(i => i.addEventListener('click', () => { lb.querySelector('img').src = i.src; lb.classList.add('open'); }));
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => e.key === 'Escape' && lb.classList.remove('open'));
+});
+
+// Formulario (Formspree)
+const form = document.getElementById('contact-form'), status = document.getElementById('form-status');
+form.addEventListener('submit', async e => {
+  e.preventDefault(); status.textContent = 'Enviando...';
+  try {
+    const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+    status.textContent = r.ok ? '¡Mensaje enviado! Gracias.' : 'No se pudo enviar. Intenta más tarde.';
+    if (r.ok) form.reset();
+  } catch { status.textContent = 'Error de conexión. Intenta de nuevo.'; }
+});
+</script>
+</body>
+</html>

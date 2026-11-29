@@ -1,0 +1,118 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: avances
+    label: Avances (blog)
+    type: file
+    path: data/avances.json
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: Título del avance
+        type: string
+        required: true
+      - name: fecha
+        label: Fecha
+        type: date
+        required: true
+      - name: juego
+        label: Juego (aparece en la etiqueta del cuadro)
+        type: string
+      - name: consola
+        label: Consola
+        type: select
+        options:
+          values:
+            - { name: psp, label: PSP }
+            - { name: vita, label: PS Vita }
+            - { name: nds, label: Nintendo DS }
+            - { name: 3ds, label: Nintendo 3DS }
+            - { name: gba, label: GBA }
+      - name: texto
+        label: Texto
+        type: rich-text
+      - name: capturas
+        label: Capturas
+        type: image
+        list: true
+      - name: original
+        label: Comparación - captura original (opcional)
+        type: image
+      - name: traducida
+        label: Comparación - captura traducida (opcional)
+        type: image
+
+  - name: proyectos
+    label: Proyectos
+    type: file
+    path: data/proyectos.json
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: Nombre del juego
+        type: string
+        required: true
+      - name: consola
+        label: Consola
+        type: select
+        options:
+          values:
+            - { name: psp, label: PSP }
+            - { name: vita, label: PS Vita }
+            - { name: nds, label: Nintendo DS }
+            - { name: 3ds, label: Nintendo 3DS }
+            - { name: gba, label: GBA }
+      - name: detalles
+        label: Detalles (ej. NIS · 2009 · inglés → español)
+        type: string
+      - name: progreso
+        label: Progreso general (0 a 100)
+        type: number
+      - name: portada
+        label: Imagen de portada
+        type: image
+      - name: tareas
+        label: Tareas
+        type: object
+        list: true
+        fields:
+          - name: nombre
+            label: Tarea
+            type: string
+          - name: estado
+            label: Estado
+            type: select
+            options:
+              values:
+                - { name: pendiente, label: Pendiente }
+                - { name: curso, label: En curso }
+                - { name: listo, label: Listo }
+      - name: parche
+        label: Enlace del parche (déjalo vacío hasta que exista)
+        type: string
+
+  - name: sitio
+    label: Textos de la página
+    type: file
+    path: data/sitio.json
+    format: json
+    fields:
+      - name: bienvenida_titulo
+        label: Título de bienvenida
+        type: string
+      - name: bienvenida_texto
+        label: Texto de bienvenida
+        type: text
+      - name: portada
+        label: Imagen de fondo de la portada
+        type: image
+      - name: sobre_mi
+        label: Sobre mí
+        type: text
+      - name: facebook
+        label: Enlace de Facebook (vacío para ocultar)
+        type: string
