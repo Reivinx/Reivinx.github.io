@@ -12,19 +12,19 @@
       },
       {
         "nombre": "Menús",
-        "estado": "pendiente"
+        "estado": "curso"
       },
       {
         "nombre": "Objetos y habilidades",
-        "estado": "pendiente"
+        "estado": "curso"
       },
       {
         "nombre": "Gráficos con texto",
-        "estado": "pendiente"
+        "estado": "curso"
       },
       {
         "nombre": "Pruebas completas",
-        "estado": "pendiente"
+        "estado": "curso"
       }
     ]
   }
