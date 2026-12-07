@@ -27,5 +27,29 @@
         "estado": "curso"
       }
     ]
+  },
+  {
+    "titulo": "Yggdra Union - We'll Never Fight Alone",
+    "consola": "psp",
+    "progreso": 80,
+    "portada": "img/2026-12-06-123218-339284.png",
+    "tareas": [
+      {
+        "nombre": "Historia",
+        "estado": "listo"
+      },
+      {
+        "nombre": "Tutorial",
+        "estado": "pendiente"
+      },
+      {
+        "nombre": "Objetos y habilidades",
+        "estado": "listo"
+      },
+      {
+        "nombre": "Imagenes",
+        "estado": "curso"
+      }
+    ]
   }
 ]
