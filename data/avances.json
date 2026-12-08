@@ -26,5 +26,12 @@
       "img/hacklink-avance-3.png",
       "img/hacklink-avance-4.png"
     ]
+  },
+  {
+    "titulo": "Disgaea 2 traducido al 100%",
+    "fecha": "2026-12-08",
+    "juego": "Disgaea 2",
+    "consola": "psp",
+    "texto": "¡Disgaea 2 ya está traducido al 100%! Terminé los diálogos de la historia principal (episodios 1 al 13), el Modo Axel y los NPC del pueblo, y ahora también los menús, las descripciones de objetos, la ayuda de las unidades y las descripciones de técnicas y magias.\n\nLo más laborioso fueron los menús: el juego guarda cada texto en un espacio de tamaño fijo y no admite ni un carácter de más, así que tuve que reescribir cada frase para que cupiera sin perder el sentido. Por decisión mía, las escenas en japonés, los videos y los nombres de armas, técnicas, magias y equipamiento se quedan como en el original.\n\nSigo trabajando con apoyo de IA sobre la copia de seguridad de mi propio juego, y revisé cada texto a mano para que sea español neutro. Ahora vienen las pruebas finales y el parche para compartir."
   }
 ]
