@@ -5,8 +5,26 @@
     "juego": "Disgaea 2",
     "consola": "psp",
     "texto": "<p>Empecé con Disgaea 2 porque es de mis favoritos de PSP y, hasta donde sé, nunca tuvo traducción al español. Por ahora voy cerca del 10%, casi todo en los diálogos del comienzo.</p><p>Uso IA como apoyo, trabajando sobre la copia de seguridad de mi propio juego, y después reviso cada línea a mano. Lo más difícil es que no se pierda el humor: Disgaea está lleno de chistes y juegos de palabras que no se pueden traducir literal.</p>",
-    "capturas": ["img/d2-rozalin.jpg", "img/d2-invocacion.jpg", "img/d2-carino.jpg", "img/d2-adell.jpg"],
+    "capturas": [
+      "img/d2-rozalin.jpg",
+      "img/d2-invocacion.jpg",
+      "img/d2-carino.jpg",
+      "img/d2-adell.jpg"
+    ],
     "original": "img/d2-original-en.jpg",
     "traducida": "img/d2-carino.jpg"
+  },
+  {
+    "titulo": "Menús, habilidades y cómics en español",
+    "fecha": "2026-12-08",
+    "juego": "Dot Hack Link (Japan)",
+    "consola": "psp",
+    "texto": "Empecé la traducción de .hack//Link, un juego de PSP que solo salió en japonés. Ya están en español gran parte de los menús, objetos, enemigos, tutoriales y los cómics de las primeras escenas. Los nombres de personajes, armas, enemigos y técnicas los dejo siempre en rōmaji; todo lo demás va en español neutro.\n\nLo más laborioso fueron las imágenes con los nombres de ataques, que redibujo una por una en rōmaji, y ajustar cada globo de los cómics para que el texto quepa. Falta la mayor parte de la historia, el chat y los videos. Trabajo con apoyo de IA sobre la copia de seguridad de mi propio juego y por ahora llevo cerca del 9 %.",
+    "capturas": [
+      "img/hacklink-avance-1.png",
+      "img/hacklink-avance-2.png",
+      "img/hacklink-avance-3.png",
+      "img/hacklink-avance-4.png"
+    ]
   }
 ]
