@@ -33,5 +33,21 @@
     "juego": "Disgaea 2",
     "consola": "psp",
     "texto": "¡Disgaea 2 ya está traducido al 100%! Terminé los diálogos de la historia principal (episodios 1 al 13), el Modo Axel y los NPC del pueblo, y ahora también los menús, las descripciones de objetos, la ayuda de las unidades y las descripciones de técnicas y magias.\n\nLo más laborioso fueron los menús: el juego guarda cada texto en un espacio de tamaño fijo y no admite ni un carácter de más, así que tuve que reescribir cada frase para que cupiera sin perder el sentido. Por decisión mía, las escenas en japonés, los videos y los nombres de armas, técnicas, magias y equipamiento se quedan como en el original.\n\nSigo trabajando con apoyo de IA sobre la copia de seguridad de mi propio juego, y revisé cada texto a mano para que sea español neutro. Ahora vienen las pruebas finales y el parche para compartir."
+  },
+  {
+    "titulo": "Yggdra Union ya está traducido",
+    "fecha": "2026-12-08",
+    "juego": "Yggdra Union",
+    "consola": "psp",
+    "texto": "¡Yggdra Union ya está traducido al español! Terminaron todos los diálogos de la historia, las frases de combate, los tutoriales, las narraciones antes de cada mapa, los menús, las descripciones de objetos, lugares y crónicas, y buena parte de los carteles gráficos del juego.\n\nLo más laborioso fue la fuente: el juego no trae tildes ni ¿ ¡, así que tuve que dibujarlas yo reutilizando otros símbolos, y después reescribir los textos para que cupieran en el espacio fijo de cada línea. Los nombres de personajes, lugares, armas, habilidades y cartas los dejo en inglés, como en el original. Todavía quedan en inglés algunos carteles gráficos, como los títulos de cada capítulo y los cuadros amarillos de los tutoriales.\n\nTrabajo con apoyo de IA sobre la copia de seguridad de mi propio juego y revisé el texto a mano. Ahora vienen las pruebas finales en PSP y el parche.",
+    "capturas": [
+      "img/yggdra-avance-1.png",
+      "img/yggdra-avance-2.png",
+      "img/yggdra-avance-3.png",
+      "img/yggdra-avance-4.png",
+      "img/yggdra-avance-5.png",
+      "img/yggdra-avance-6.png",
+      "img/yggdra-avance-7.png"
+    ]
   }
 ]
