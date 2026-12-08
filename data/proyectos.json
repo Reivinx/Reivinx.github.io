@@ -55,16 +55,21 @@
   {
     "titulo": "Dot Hack Link (Japan)",
     "consola": "psp",
-    "progreso": 1,
+    "detalles": "CyberConnect2 · japonés → español",
+    "progreso": 9,
     "portada": "img/2026-12-06-232352-927431.png",
     "tareas": [
       {
         "nombre": "Historia",
-        "estado": "pendiente"
+        "estado": "curso"
       },
       {
         "nombre": "Menus",
-        "estado": "pendiente"
+        "estado": "curso"
+      },
+      {
+        "nombre": "Imágenes y cómics",
+        "estado": "curso"
       }
     ]
   }
