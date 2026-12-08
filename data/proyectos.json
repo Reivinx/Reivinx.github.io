@@ -3,24 +3,24 @@
     "titulo": "Disgaea 2: Dark Hero Days",
     "consola": "psp",
     "detalles": "NIS · 2009 · inglés → español",
-    "progreso": 90,
+    "progreso": 100,
     "portada": "img/d2-adell.jpg",
     "tareas": [
       {
         "nombre": "Diálogos",
-        "estado": "curso"
+        "estado": "listo"
       },
       {
         "nombre": "Menús",
-        "estado": "curso"
+        "estado": "listo"
       },
       {
         "nombre": "Objetos y habilidades",
-        "estado": "curso"
+        "estado": "listo"
       },
       {
         "nombre": "Gráficos con texto",
-        "estado": "curso"
+        "estado": "listo"
       },
       {
         "nombre": "Pruebas completas",
