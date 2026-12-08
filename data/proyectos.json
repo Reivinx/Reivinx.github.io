@@ -73,5 +73,22 @@
         "estado": "curso"
       }
     ]
+  },
+  {
+    "titulo": "Z.H.P. Unlosing Ranger vs Darkdeath Evilman (Europe)",
+    "consola": "psp",
+    "detalles": "NIS · 2010 · inglés → español",
+    "progreso": 8,
+    "portada": "img/zhp-proyecto-reportera-tv.png",
+    "tareas": [
+      {
+        "nombre": "Historia (capítulos 1 y 2)",
+        "estado": "curso"
+      },
+      {
+        "nombre": "Menús, objetos y habilidades",
+        "estado": "pendiente"
+      }
+    ]
   }
 ]
