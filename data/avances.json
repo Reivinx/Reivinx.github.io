@@ -49,5 +49,18 @@
       "img/yggdra-avance-6.png",
       "img/yggdra-avance-7.png"
     ]
+  },
+  {
+    "titulo": "Inicio de la traducción de Z.H.P. al español",
+    "fecha": "2026-12-08",
+    "juego": "Z.H.P. Unlosing Ranger vs Darkdeath Evilman",
+    "consola": "psp",
+    "texto": "Empecé con Z.H.P. Unlosing Ranger vs Darkdeath Evilman, un juego de NIS que nunca tuvo traducción al español. Por ahora llevo cerca del 8 % del total: el prólogo y los capítulos 1 y 2 de la historia ya están en español, con tildes, ñ y signos de apertura funcionando en pantalla.\n\nTrabajo con apoyo de IA sobre la copia de seguridad de mi propio juego. Lo más laborioso fue la fuente: el juego no trae tildes, así que tuve que redibujar celdas de la fuente existente y medir el ancho de cada símbolo para que el texto no se vea pegado. Los nombres de personajes, objetos y ataques los dejo en inglés.\n\nFalta mucho: los demás capítulos, los diálogos del pueblo, los menús, los objetos y las habilidades. Además, la ISO de prueba todavía se cierra en algunas partes, así que estoy buscando la causa antes de compartir un parche.",
+    "capturas": [
+      "img/zhp-proyecto-reportera-tv.png",
+      "img/zhp-proyecto-familia.png",
+      "img/zhp-proyecto-darkdeath-evilman.png",
+      "img/zhp-proyecto-unlosing-ranger.png"
+    ]
   }
 ]
