@@ -15,11 +15,11 @@
     "traducida": "img/d2-carino.jpg"
   },
   {
-    "titulo": "Menús, habilidades y cómics en español",
+    "titulo": "Historia principal, menús y habilidades en español",
     "fecha": "2026-12-08",
     "juego": "Dot Hack Link (Japan)",
     "consola": "psp",
-    "texto": "Empecé la traducción de .hack//Link, un juego de PSP que solo salió en japonés. Ya están en español gran parte de los menús, objetos, enemigos, tutoriales y los cómics de las primeras escenas. Los nombres de personajes, armas, enemigos y técnicas los dejo siempre en rōmaji; todo lo demás va en español neutro.\n\nLo más laborioso fueron las imágenes con los nombres de ataques, que redibujo una por una en rōmaji, y ajustar cada globo de los cómics para que el texto quepa. Falta la mayor parte de la historia, el chat y los videos. Trabajo con apoyo de IA sobre la copia de seguridad de mi propio juego y por ahora llevo cerca del 9 %.",
+    "texto": "Sigo con la traducción de .hack//Link, un juego de PSP que solo salió en japonés. Ya están en español los menús, objetos, enemigos, tutoriales, habilidades, los cómics de las primeras escenas y todos los textos de la interfaz, y ahora también la historia principal completa, de principio a fin. Los nombres de personajes, armas, enemigos y técnicas los dejo siempre en rōmaji; todo lo demás va en español neutro.\n\nLo más laborioso fue la historia: miles de líneas de diálogo que tuve que ajustar para que cupieran en cada cuadro, además de las imágenes con nombres de ataques que redibujé una por una en rōmaji. Faltan los eventos secundarios, el chat y los videos. Trabajo con apoyo de IA sobre la copia de seguridad de mi propio juego y por ahora llevo alrededor del 50 %.",
     "capturas": [
       "img/hacklink-avance-1.png",
       "img/hacklink-avance-2.png",
